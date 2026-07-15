@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title> Temperature Conversion</title>
+</head>
+<body>
+  <form method="POST" action="">
+    <p>Enter Value:</p>
+    <input type="number" name="temperature">
+	<label>
+    <input type="radio" name="conversion" value="C_to_F">
+	Celcius to Fahrenheit
+	</label>
+	<label>
+    <input type="radio" name="conversion" value="F_to_C">
+	 Fahrenheit to celcius
+	</label>
+    <input type="submit" value="submit">
+  </form>
+<p>converted temperature: {{result}}</p>
+</body>
+</html>

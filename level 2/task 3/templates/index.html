@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Word Counter</title>
+</head>
+<body>
+  <form method="POST" action="">
+    <textarea name="text" rows="5" cols="40">{{text}}</textarea><br>
+    <input type="submit" value="Count">
+  </form>
+  <ul>
+    {% for word, count in counts.items() %}
+      <li>{{word}}: {{count}}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
